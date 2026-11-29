@@ -1,15 +1,15 @@
 {
-  "scan_time": "2026-11-28T20:45:16.979599+00:00",
+  "scan_time": "2026-11-29T01:53:03.880235+00:00",
   "macro_context": {
     "macro_risk": {
       "nearest_event": "非农就业数据(NFP)",
       "event_datetime_utc_approx": "2026-12-04T08:30:00",
-      "hours_until": 152.5,
+      "hours_until": 128.5,
       "fomc": {
         "start": "2026-12-08",
         "end": "2026-12-09",
         "has_sep_dot_plot": true,
-        "days_until_decision": 11
+        "days_until_decision": 10
       },
       "next_nfp": "2026-12-04",
       "cpi": {

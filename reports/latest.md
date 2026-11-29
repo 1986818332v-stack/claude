@@ -1,8 +1,8 @@
 # 机构级永续合约扫描报告
-生成时间(UTC): 2026-11-28T20:45:16.979599+00:00
+生成时间(UTC): 2026-11-29T01:53:03.880235+00:00
 
 ## 宏观背景
-- 最近宏观风险事件: **非农就业数据(NFP)**,距离约 152.5 小时
+- 最近宏观风险事件: **非农就业数据(NFP)**,距离约 128.5 小时
 - CPI 预计发布窗口(粗略): 2026-11-10 ~ 2026-11-15  _(CPI精确日期未在config.CPI_RELEASE_DATES_KNOWN中维护,建议核对BLS官网后补充)_
 - BTC现货ETF最近一日净流入: -1113.7M USD(Minimum)
 - BTC现货ETF累计净流入: 51268.0M USD
@@ -12,13 +12,7 @@
 
 - 地缘政治风险信号(来源: RSS关键词近似(GDELT不可用时的备用方案)): **低**
 
-**特朗普相关言论监听(免费近似,来源GDELT全球媒体转述,非直接抓取其社交账号)**:
-- [townandcountrymag.com] Where Is Everyone From FTX Now ? From Sam Bankman - Fried Prison Cell to Caroline Ellison New Job (20261128T194500Z)
-- [tribune.com.pk] Trump - backed World Liberty crypto token falls around 50 % overnight (20261128T194500Z)
-- [morningstar.com] We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401 ( k ) balance (20261128T193000Z)
-- [eldoradonews.com] Republicans rethink tariffs , giving Democrats an opening to challenge Trump (20261128T193000Z)
-- [dailyk2.com] Islamabad Police Deny Arrest of Fazlur Rehman Son Amid CDA (20261128T193000Z)
-> 说明:这是新闻媒体对相关言论的转述报道,通常有几分钟到几十分钟延迟,无法做到社交媒体秒级抢跑,但对波段/日内交易时效性足够。
+- 特朗普相关言论监听: 本轮GDELT未返回相关报道或该数据源暂不可用
 
 ## 交易计划
 本轮扫描未发现任何标的满足最低分析门槛。
