@@ -1,16 +1,16 @@
 # 机构级永续合约扫描报告
-生成时间(UTC): 2026-12-05T00:40:49.375033+00:00
+生成时间(UTC): 2026-12-05T08:48:54.664012+00:00
 
 ## 宏观背景
 - 最近宏观风险事件: **FOMC利率决议(含点阵图)**,距离约 110.0 小时
 - CPI 预计发布窗口(粗略): 2026-12-10 ~ 2026-12-15  _(CPI精确日期未在config.CPI_RELEASE_DATES_KNOWN中维护,建议核对BLS官网后补充)_
 - BTC现货ETF最近一日净流入: -1113.7M USD(Minimum)
-- BTC现货ETF累计净流入: 49997.0M USD
+- BTC现货ETF累计净流入: 49469.0M USD
 - ETH现货ETF最近一日净流入: -465.1M USD(Minimum)
 
 > 说明:目前只有 BTC/ETH 有现货ETF与足够流动性的期权市场,这是市场现实而非抓取限制;若未来其他币种ETF/期权上市,只需在config.py扩展即可复用同一套逻辑。
 
-- 地缘政治风险信号(来源: RSS关键词近似(GDELT不可用时的备用方案)): **中**,相关标题示例: Binance warns Chrome flaw could expose Android users’ saved passwords; Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning
+- 地缘政治风险信号(来源: GDELT新闻语气时间线): **平稳**(新闻语气变化值: -0.21)
 
 **特朗普相关言论监听(免费近似,来源GDELT全球媒体转述,非直接抓取其社交账号)**:
 - [cointelegraph.com] Hyperliquid Faces Regulatory Risk Despite DEX Lead : Neuner (20261204T110000Z)
