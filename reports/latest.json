@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-05T17:46:34.419254+00:00",
+  "scan_time": "2026-12-05T23:52:00.799115+00:00",
   "macro_context": {
     "macro_risk": {
       "nearest_event": "FOMC利率决议(含点阵图)",
@@ -46,8 +46,8 @@
     "sector_clusters": {}
   },
   "geopolitical_risk": {
-    "score": -0.15,
-    "risk_level": "低"
+    "score": -0.3,
+    "risk_level": "温和升级"
   },
   "results": []
 }
