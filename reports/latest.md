@@ -1,5 +1,5 @@
 # 机构级永续合约扫描报告
-生成时间(UTC): 2026-12-06T15:52:51.568078+00:00
+生成时间(UTC): 2026-12-06T22:38:50.237954+00:00
 
 ## 宏观背景
 - 最近宏观风险事件: **FOMC利率决议(含点阵图)**,距离约 86.0 小时
@@ -12,13 +12,7 @@
 
 - 地缘政治风险信号(来源: RSS关键词近似(GDELT不可用时的备用方案)): **中**,相关标题示例: Payward wins conditional OCC approval for US national trust bank; Binance warns Chrome flaw could expose Android users’ saved passwords
 
-**特朗普相关言论监听(免费近似,来源GDELT全球媒体转述,非直接抓取其社交账号)**:
-- [cointelegraph.com] Sun calls for Trump - linked token delisting (20261206T041500Z)
-- [247wallst.com] Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered . Could These Bitcoin Treasury Companies Be Next ?  (20261206T041500Z)
-- [sf.koreatimes.com] 美 연준 추가 긴축 전망 … 내년 3월까지 3차례 인상 관측도 (20261205T213000Z)
-- [cointelegraph.com] Sun calls for Trump - linked token delisting (20261205T213000Z)
-- [pravda.sk] Oligarchovia bohatli aj počas vojny , teraz sa karta obracia . Ruská ekonomika začína narážať na svoje limity - Ekonomika - Správy (20261205T213000Z)
-> 说明:这是新闻媒体对相关言论的转述报道,通常有几分钟到几十分钟延迟,无法做到社交媒体秒级抢跑,但对波段/日内交易时效性足够。
+- 特朗普相关言论监听: 本轮GDELT未返回相关报道或该数据源暂不可用
 
 ## 交易计划
 本轮扫描未发现任何标的满足最低分析门槛。
