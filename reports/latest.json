@@ -1,15 +1,15 @@
 {
-  "scan_time": "2026-12-05T23:52:00.799115+00:00",
+  "scan_time": "2026-12-06T06:06:24.951664+00:00",
   "macro_context": {
     "macro_risk": {
       "nearest_event": "FOMC利率决议(含点阵图)",
       "event_datetime_utc_approx": "2026-12-09T14:00:00",
-      "hours_until": 110.0,
+      "hours_until": 86.0,
       "fomc": {
         "start": "2026-12-08",
         "end": "2026-12-09",
         "has_sep_dot_plot": true,
-        "days_until_decision": 4
+        "days_until_decision": 3
       },
       "next_nfp": "2027-01-01",
       "cpi": {
@@ -46,8 +46,8 @@
     "sector_clusters": {}
   },
   "geopolitical_risk": {
-    "score": -0.3,
-    "risk_level": "温和升级"
+    "score": -0.15,
+    "risk_level": "低"
   },
   "results": []
 }
