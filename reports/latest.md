@@ -1,5 +1,5 @@
 # 机构级永续合约扫描报告
-生成时间(UTC): 2026-12-06T06:06:24.951664+00:00
+生成时间(UTC): 2026-12-06T15:52:51.568078+00:00
 
 ## 宏观背景
 - 最近宏观风险事件: **FOMC利率决议(含点阵图)**,距离约 86.0 小时
@@ -10,7 +10,7 @@
 
 > 说明:目前只有 BTC/ETH 有现货ETF与足够流动性的期权市场,这是市场现实而非抓取限制;若未来其他币种ETF/期权上市,只需在config.py扩展即可复用同一套逻辑。
 
-- 地缘政治风险信号(来源: RSS关键词近似(GDELT不可用时的备用方案)): **低**,相关标题示例: Binance warns Chrome flaw could expose Android users’ saved passwords
+- 地缘政治风险信号(来源: RSS关键词近似(GDELT不可用时的备用方案)): **中**,相关标题示例: Payward wins conditional OCC approval for US national trust bank; Binance warns Chrome flaw could expose Android users’ saved passwords
 
 **特朗普相关言论监听(免费近似,来源GDELT全球媒体转述,非直接抓取其社交账号)**:
 - [cointelegraph.com] Sun calls for Trump - linked token delisting (20261206T041500Z)
