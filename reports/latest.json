@@ -1,15 +1,15 @@
 {
-  "scan_time": "2026-12-06T22:38:50.237954+00:00",
+  "scan_time": "2026-12-07T04:01:27.045064+00:00",
   "macro_context": {
     "macro_risk": {
       "nearest_event": "FOMC利率决议(含点阵图)",
       "event_datetime_utc_approx": "2026-12-09T14:00:00",
-      "hours_until": 86.0,
+      "hours_until": 62.0,
       "fomc": {
         "start": "2026-12-08",
         "end": "2026-12-09",
         "has_sep_dot_plot": true,
-        "days_until_decision": 3
+        "days_until_decision": 2
       },
       "next_nfp": "2027-01-01",
       "cpi": {
