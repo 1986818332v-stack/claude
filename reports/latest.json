@@ -1,15 +1,15 @@
 {
-  "scan_time": "2026-12-08T16:15:55.269103+00:00",
+  "scan_time": "2026-12-09T01:59:57.758252+00:00",
   "macro_context": {
     "macro_risk": {
       "nearest_event": "FOMC利率决议(含点阵图)",
       "event_datetime_utc_approx": "2026-12-09T14:00:00",
-      "hours_until": 38.0,
+      "hours_until": 14.0,
       "fomc": {
         "start": "2026-12-08",
         "end": "2026-12-09",
         "has_sep_dot_plot": true,
-        "days_until_decision": 1
+        "days_until_decision": 0
       },
       "next_nfp": "2027-01-01",
       "cpi": {
@@ -26,14 +26,14 @@
     },
     "btc_etf": {
       "available": true,
-      "cumulative_total_flow_musd": 49683.0,
+      "cumulative_total_flow_musd": 49667.0,
       "latest_day_flow_musd": -1113.7,
       "latest_day_label": "Minimum",
       "source": "https://farside.co.uk/btc/"
     },
     "eth_etf": {
       "available": true,
-      "cumulative_total_flow_musd": 10561.0,
+      "cumulative_total_flow_musd": 10539.0,
       "latest_day_flow_musd": -465.1,
       "latest_day_label": "Minimum",
       "source": "https://farside.co.uk/eth/"
