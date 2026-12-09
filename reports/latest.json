@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-09T01:59:57.758252+00:00",
+  "scan_time": "2026-12-09T14:39:50.202638+00:00",
   "macro_context": {
     "macro_risk": {
       "nearest_event": "FOMC利率决议(含点阵图)",
@@ -26,14 +26,14 @@
     },
     "btc_etf": {
       "available": true,
-      "cumulative_total_flow_musd": 49667.0,
+      "cumulative_total_flow_musd": 50101.0,
       "latest_day_flow_musd": -1113.7,
       "latest_day_label": "Minimum",
       "source": "https://farside.co.uk/btc/"
     },
     "eth_etf": {
       "available": true,
-      "cumulative_total_flow_musd": 10539.0,
+      "cumulative_total_flow_musd": 10551.0,
       "latest_day_flow_musd": -465.1,
       "latest_day_label": "Minimum",
       "source": "https://farside.co.uk/eth/"
@@ -46,8 +46,8 @@
     "sector_clusters": {}
   },
   "geopolitical_risk": {
-    "score": -0.15,
-    "risk_level": "低"
+    "score": -0.3,
+    "risk_level": "中"
   },
   "results": []
 }
