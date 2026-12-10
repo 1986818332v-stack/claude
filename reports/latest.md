@@ -1,5 +1,5 @@
 # 机构级永续合约扫描报告
-生成时间(UTC): 2026-12-10T05:30:49.488633+00:00
+生成时间(UTC): 2026-12-10T22:01:28.175325+00:00
 
 ## 宏观背景
 - 最近宏观风险事件: **非农就业数据(NFP)**,距离约 536.5 小时
@@ -10,14 +10,14 @@
 
 > 说明:目前只有 BTC/ETH 有现货ETF与足够流动性的期权市场,这是市场现实而非抓取限制;若未来其他币种ETF/期权上市,只需在config.py扩展即可复用同一套逻辑。
 
-- 地缘政治风险信号(来源: GDELT新闻语气时间线): **平稳**(新闻语气变化值: 0.08)
+- 地缘政治风险信号(来源: GDELT新闻语气时间线): **平稳**(新闻语气变化值: -0.5)
 
 **特朗普相关言论监听(免费近似,来源GDELT全球媒体转述,非直接抓取其社交账号)**:
-- [kfyr.iheart.com] Fed Raises Rates Amid Inflation Concerns | KFYR 550 AM / 99 . 7 FM (20261209T234500Z)
-- [commercialobserver.com] Fed Ends 2026 With Rate Hike and Signals Two More Increases for 2027 (20261209T234500Z)
-- [aol.com] Crypto could soon be in your 401 ( k ) under this new Labor Department rule change (20261209T234500Z)
-- [kasu.org] The Federal Reserve raises key interest rate despite pressure from Trump to cut (20261209T234500Z)
-- [heraldglobe.com] Update : U . S . Fed hikes interest rate to tame persistent inflation (20261209T234500Z)
+- [investorideas.com] Daily Gold Trading Report - Thursday , December 10 , 2026 (20261210T150000Z)
+- [royalgazette.com] Two Bermuda banks raise lending rates after Fed hike (20261210T150000Z)
+- [driving.ca] Subaru cuts Impreza line to single trim in 2027 (20261210T150000Z)
+- [thedailybeast.com] FBI Director  Keystone Kash  Patel Told to Testify Over Shocking Cover - Up Claim (20261210T150000Z)
+- [nakedcapitalism.com] Links 12 / 10 / 2026 | naked capitalism (20261210T150000Z)
 > 说明:这是新闻媒体对相关言论的转述报道,通常有几分钟到几十分钟延迟,无法做到社交媒体秒级抢跑,但对波段/日内交易时效性足够。
 
 ## 交易计划
