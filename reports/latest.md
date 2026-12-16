@@ -1,5 +1,5 @@
 # 机构级永续合约扫描报告
-生成时间(UTC): 2026-12-16T06:20:29.872606+00:00
+生成时间(UTC): 2026-12-16T17:28:30.488432+00:00
 
 ## 宏观背景
 - 最近宏观风险事件: **非农就业数据(NFP)**,距离约 392.5 小时
@@ -10,14 +10,14 @@
 
 > 说明:目前只有 BTC/ETH 有现货ETF与足够流动性的期权市场,这是市场现实而非抓取限制;若未来其他币种ETF/期权上市,只需在config.py扩展即可复用同一套逻辑。
 
-- 地缘政治风险信号(来源: RSS关键词近似(GDELT不可用时的备用方案)): **低**,相关标题示例: US stablecoin rules could push Circle and SoFi toward Treasurys
+- 地缘政治风险信号(来源: GDELT新闻语气时间线): **平稳**(新闻语气变化值: 0.76)
 
 **特朗普相关言论监听(免费近似,来源GDELT全球媒体转述,非直接抓取其社交账号)**:
-- [theage.com.au]   Listen to me : Trump rages at G20 as corruption questions hit home (20261216T053000Z)
-- [thehindu.com] India sees focus on tech , energy in U . S . ties after concluding trade deal talks (20261216T053000Z)
-- [theshillongtimes.com] A step forward | The Shillong Times (20261216T053000Z)
-- [2news.com] Asian stocks are mixed after losses in major technology stocks deepen on Wall St (20261216T053000Z)
-- [ghanamma.com] US trade deals with India and Vietnam signed at G20 – Ghanamma . com (20261216T053000Z)
+- [city.udn.com] 美國 「 政 、 經 」 備忘錄 – 開欄文 - 時事論壇 (20261216T073000Z)
+- [manilatimes.net] Brazil , Canada and Mexico agree to deepen trade ties and fight organized crime (20261216T073000Z)
+- [cnbc.com] Trump tells Xi U . S . is willing to export more chips to China : Xinhua (20261216T073000Z)
+- [thehindubusinessline.com] US - China trade tensions : Trump - Xi summits leave tariffs , rare earth disputes unresolved (20261216T073000Z)
+- [vz.ru] Китай сохранил преимущество в торговой войне с США :: Новости дня / ВЗГЛЯД (20261216T073000Z)
 > 说明:这是新闻媒体对相关言论的转述报道,通常有几分钟到几十分钟延迟,无法做到社交媒体秒级抢跑,但对波段/日内交易时效性足够。
 
 ## 交易计划
