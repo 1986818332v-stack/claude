@@ -1,5 +1,5 @@
 # 机构级永续合约扫描报告
-生成时间(UTC): 2026-12-20T15:35:57.389904+00:00
+生成时间(UTC): 2026-12-20T19:49:08.223279+00:00
 
 ## 宏观背景
 - 最近宏观风险事件: **非农就业数据(NFP)**,距离约 296.5 小时
@@ -12,7 +12,13 @@
 
 - 地缘政治风险信号(来源: RSS关键词近似(GDELT不可用时的备用方案)): **低**,相关标题示例: Binance restricts KuCoin transactions following EU sanctions
 
-- 特朗普相关言论监听: 本轮GDELT未返回相关报道或该数据源暂不可用
+**特朗普相关言论监听(免费近似,来源GDELT全球媒体转述,非直接抓取其社交账号)**:
+- [livemint.com] Fewer offers , lower pay , longer bonds : Tech campus hiring falls up to 50 % at Indian colleges amid AI shift (20261220T174500Z)
+- [businesstoday.in]   No country has succeeded without good export : Montek Singh Ahluwalia welcomes India trade deals (20261220T174500Z)
+- [livemint.com] Delhi to create 123 - post GST executive cadre to tackle tax evasion and revenue loss : Details here (20261220T174500Z)
+- [livemint.com] Ownly to pass delivery costs to customers while keeping restaurant commissions at zero : Rapido co - founder (20261220T174500Z)
+- [livemint.com] Ashok Khemka on Tukaram Mundhe tenure :  Political support  key to officers taking on powerful people (20261220T174500Z)
+> 说明:这是新闻媒体对相关言论的转述报道,通常有几分钟到几十分钟延迟,无法做到社交媒体秒级抢跑,但对波段/日内交易时效性足够。
 
 ## 交易计划
 本轮扫描未发现任何标的满足最低分析门槛。
