@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-23T08:38:08.950410+00:00",
+  "scan_time": "2026-12-23T16:19:34.686198+00:00",
   "macro_context": {
     "macro_risk": {
       "nearest_event": "非农就业数据(NFP)",
@@ -47,7 +47,7 @@
   },
   "geopolitical_risk": {
     "score": 0.0,
-    "risk_level": "平稳"
+    "risk_level": "低"
   },
   "results": []
 }
