@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-25T16:16:21.485724+00:00",
+  "scan_time": "2026-12-25T21:26:29.350820+00:00",
   "macro_context": {
     "macro_risk": {
       "nearest_event": "非农就业数据(NFP)",
@@ -46,8 +46,2972 @@
     "sector_clusters": {}
   },
   "geopolitical_risk": {
-    "score": -0.3,
-    "risk_level": "中"
+    "score": -0.15,
+    "risk_level": "低"
   },
-  "results": []
+  "results": [
+    {
+      "symbol": "WLDUSDT",
+      "verdict": {
+        "total_score": 30.99,
+        "direction": "偏多",
+        "confidence": "低",
+        "contributions": {
+          "multi_tf_resonance": {
+            "score": 0.069,
+            "weight": 14,
+            "contribution": 0.97
+          },
+          "ict_smc_structure": {
+            "score": 0.1,
+            "weight": 27,
+            "contribution": 2.7
+          },
+          "price_action_naked_k": {
+            "score": 1.0,
+            "weight": 13,
+            "contribution": 13.0
+          },
+          "funding_rate": {
+            "score": 0.0,
+            "weight": 8,
+            "contribution": 0.0
+          },
+          "open_interest": {
+            "score": 0.5,
+            "weight": 22,
+            "contribution": 11.0
+          },
+          "spot_perp_basis": {
+            "score": 0.5,
+            "weight": 8,
+            "contribution": 4.0
+          },
+          "order_book_imbalance": {
+            "score": -0.013,
+            "weight": 6,
+            "contribution": -0.08
+          },
+          "news_sentiment": {
+            "score": -0.3,
+            "weight": 2,
+            "contribution": -0.6
+          }
+        },
+        "missing_modules": [
+          "macro_calendar",
+          "macro_market",
+          "etf_flow",
+          "trump_crypto_sentiment",
+          "options_skew"
+        ],
+        "weight_coverage_pct": 100.0
+      },
+      "plans": [],
+      "watchlist": [
+        {
+          "symbol": "WLDUSDT",
+          "line": "SMC精确入场(5m结构 → HTF流动性目标)",
+          "timeframe_basis": "5m",
+          "zone_type": "失衡缺口(FVG)",
+          "direction": "做多",
+          "entry_zone": [
+            0.2562,
+            0.2576
+          ],
+          "confirmation": "价格进入 0.2562 ~ 0.2576(失衡缺口(FVG))后,出现收盘价高于区间上沿的看涨确认K线,或该区间放量至近20根均量1.3倍以上",
+          "stop_loss": 0.255,
+          "stop_loss_pct": 0.74,
+          "stop_within_target_range": true,
+          "tp1": 0.2598,
+          "tp1_is_fallback": false,
+          "tp1_risk_reward": 1.53,
+          "tp2": 0.2759,
+          "tp2_is_fallback": true,
+          "tp2_risk_reward": 10.0,
+          "meets_rr_threshold": false,
+          "extreme_rr_achieved": true,
+          "entry_zone_is_fallback": false,
+          "volatility_sl_note": "止损缓冲已按波动率修正(ATR倍数=1.2)"
+        }
+      ],
+      "phase": {
+        "phase": "吸筹期",
+        "confidence": "中",
+        "reasoning": [
+          "价格横盘、OI小幅上升、成交量未剧烈放大 → 疑似底部吸筹"
+        ],
+        "suggestion": "可重点观察,不代表立即入场信号"
+      },
+      "volume_profile": {
+        "poc": 0.257762,
+        "vah": 0.267816,
+        "val": 0.220288,
+        "bin_size": 0.001828
+      },
+      "volume_profile_note": "价格处于价值区(VAH~VAL)内,属于公允价值区间,双向都有交易者认可",
+      "liquidation_simulation": {
+        "note": "本模拟基于成交量聚集区+常见杠杆倍数推算,非交易所真实清算数据,仅供剧本参考",
+        "long_liquidation_clusters_top3": [
+          {
+            "price_level": 0.199361,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          },
+          {
+            "price_level": 0.212578,
+            "density": 1,
+            "leverages_involved": [
+              25
+            ]
+          },
+          {
+            "price_level": 0.216984,
+            "density": 1,
+            "leverages_involved": [
+              50
+            ]
+          }
+        ],
+        "short_liquidation_clusters_top3": [
+          {
+            "price_level": 0.221389,
+            "density": 1,
+            "leverages_involved": [
+              100
+            ]
+          },
+          {
+            "price_level": 0.223592,
+            "density": 1,
+            "leverages_involved": [
+              50
+            ]
+          },
+          {
+            "price_level": 0.227998,
+            "density": 1,
+            "leverages_involved": [
+              25
+            ]
+          }
+        ]
+      },
+      "htf_liquidity": {
+        "available": true,
+        "key_levels": {
+          "PDH": 0.2724,
+          "PDL": 0.2545,
+          "PWH": 0.2733,
+          "PWL": 0.1819
+        },
+        "confluence": {
+          "hits": [],
+          "confidence_boost": 0.0
+        }
+      },
+      "options_sentiment": null,
+      "anomaly_self_history_pct": 0.75,
+      "raw_signals": {
+        "resonance": {
+          "score": 0.069,
+          "trends": {
+            "5m": {
+              "direction": 0.294,
+              "label": "多头趋势"
+            },
+            "15m": {
+              "direction": 0.196,
+              "label": "震荡/趋势不明"
+            },
+            "1h": {
+              "direction": -0.223,
+              "label": "震荡/趋势不明"
+            },
+            "4h": {
+              "direction": 1.0,
+              "label": "多头趋势"
+            },
+            "1d": {
+              "direction": -0.4,
+              "label": "空头趋势"
+            }
+          },
+          "aligned": false
+        },
+        "ict_smc": {
+          "score": 0.1,
+          "detail": {
+            "bos_choch": {
+              "signal": "突破前高_趋势不明",
+              "direction": "long",
+              "level": 0.2567
+            },
+            "fair_value_gaps": [
+              {
+                "type": "看跌FVG",
+                "direction": "short",
+                "zone_low": 0.2617,
+                "zone_high": 0.2619,
+                "index": 291,
+                "filled": false
+              },
+              {
+                "type": "看跌FVG",
+                "direction": "short",
+                "zone_low": 0.2602,
+                "zone_high": 0.2613,
+                "index": 292,
+                "filled": false
+              }
+            ],
+            "order_blocks": [
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 0.2603,
+                "zone_high": 0.2625,
+                "break_index": 285
+              },
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 0.2542,
+                "zone_high": 0.2559,
+                "break_index": 299
+              },
+              {
+                "type": "看跌订单块",
+                "direction": "short",
+                "zone_low": 0.2631,
+                "zone_high": 0.2648,
+                "break_index": 291
+              }
+            ],
+            "liquidity_sweep": null
+          }
+        },
+        "naked_k": {
+          "score": 1.0,
+          "patterns": [
+            {
+              "pattern": "长下影线(锤子/看涨拒绝)",
+              "direction": "long",
+              "strength": 1.0
+            },
+            {
+              "pattern": "内包线(蓄势待变盘)",
+              "direction": "neutral",
+              "strength": 0.5
+            }
+          ]
+        },
+        "funding": {
+          "score": 0.0,
+          "current_funding_pct": -0.0095,
+          "crowding": "正常范围",
+          "trend_note": ""
+        },
+        "open_interest": {
+          "score": 0.5,
+          "note": "价涨OI增:新多头进场,趋势健康",
+          "oi_change": 14326339.0,
+          "oi_change_pct": 7.007515448513249
+        },
+        "spot_perp": {
+          "score": 0.5,
+          "basis_pct": -0.155,
+          "notes": [
+            "永续对现货贴水-0.15%,情绪偏冷/存在恐慌",
+            "永续CVD下降但现货CVD走平/上升:下跌主要是杠杆挤压,非真实抛售"
+          ]
+        },
+        "order_book_imbalance": {
+          "score": -0.013,
+          "raw_obi": -0.0067,
+          "exchanges_used": 2
+        },
+        "news_sentiment": {
+          "score": -0.3,
+          "matched_titles": []
+        }
+      },
+      "anomaly_market_pct": 0.816,
+      "anomaly_note": "自身历史排名前25%、全场强度排名前18%、OI变化量(张)约14,326,339.00"
+    },
+    {
+      "symbol": "APTUSDT",
+      "verdict": {
+        "total_score": 27.98,
+        "direction": "偏多",
+        "confidence": "低",
+        "contributions": {
+          "multi_tf_resonance": {
+            "score": -0.028,
+            "weight": 14,
+            "contribution": -0.39
+          },
+          "ict_smc_structure": {
+            "score": 0.1,
+            "weight": 27,
+            "contribution": 2.7
+          },
+          "price_action_naked_k": {
+            "score": 1.0,
+            "weight": 13,
+            "contribution": 13.0
+          },
+          "funding_rate": {
+            "score": 0.0,
+            "weight": 8,
+            "contribution": 0.0
+          },
+          "open_interest": {
+            "score": 0.5,
+            "weight": 22,
+            "contribution": 11.0
+          },
+          "spot_perp_basis": {
+            "score": 0.3,
+            "weight": 8,
+            "contribution": 2.4
+          },
+          "order_book_imbalance": {
+            "score": -0.021,
+            "weight": 6,
+            "contribution": -0.13
+          },
+          "news_sentiment": {
+            "score": -0.3,
+            "weight": 2,
+            "contribution": -0.6
+          }
+        },
+        "missing_modules": [
+          "macro_calendar",
+          "macro_market",
+          "etf_flow",
+          "trump_crypto_sentiment",
+          "options_skew"
+        ],
+        "weight_coverage_pct": 100.0
+      },
+      "plans": [],
+      "watchlist": [
+        {
+          "symbol": "APTUSDT",
+          "line": "SMC精确入场(5m结构 → HTF流动性目标)",
+          "timeframe_basis": "5m",
+          "zone_type": "订单块(OB)",
+          "direction": "做多",
+          "entry_zone": [
+            0.3504,
+            0.3508
+          ],
+          "confirmation": "价格进入 0.3504 ~ 0.3508(订单块(OB))后,出现收盘价高于区间上沿的看涨确认K线,或该区间放量至近20根均量1.3倍以上",
+          "stop_loss": 0.349346,
+          "stop_loss_pct": 0.358,
+          "stop_within_target_range": true,
+          "tp1": 0.3515,
+          "tp1_is_fallback": false,
+          "tp1_risk_reward": 0.72,
+          "tp2": 0.3889,
+          "tp2_is_fallback": false,
+          "tp2_risk_reward": 30.54,
+          "meets_rr_threshold": false,
+          "extreme_rr_achieved": true,
+          "entry_zone_is_fallback": false,
+          "volatility_sl_note": "止损缓冲已按波动率修正(ATR倍数=1.2)"
+        }
+      ],
+      "phase": {
+        "phase": "阶段特征不明显",
+        "confidence": "低",
+        "reasoning": [
+          "未匹配到六个典型阶段组合中的任何一个,可能处于过渡状态"
+        ]
+      },
+      "volume_profile": {
+        "poc": 0.344185,
+        "vah": 0.36451,
+        "val": 0.325486,
+        "bin_size": 0.001626
+      },
+      "volume_profile_note": "价格处于价值区(VAH~VAL)内,属于公允价值区间,双向都有交易者认可",
+      "liquidation_simulation": {
+        "note": "本模拟基于成交量聚集区+常见杠杆倍数推算,非交易所真实清算数据,仅供剧本参考",
+        "long_liquidation_clusters_top3": [
+          {
+            "price_level": 0.294565,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          },
+          {
+            "price_level": 0.311487,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          },
+          {
+            "price_level": 0.314094,
+            "density": 1,
+            "leverages_involved": [
+              25
+            ]
+          }
+        ],
+        "short_liquidation_clusters_top3": [
+          {
+            "price_level": 0.356319,
+            "density": 2,
+            "leverages_involved": [
+              10,
+              25
+            ]
+          },
+          {
+            "price_level": 0.377076,
+            "density": 2,
+            "leverages_involved": [
+              10,
+              25
+            ]
+          },
+          {
+            "price_level": 0.327113,
+            "density": 1,
+            "leverages_involved": [
+              100
+            ]
+          }
+        ]
+      },
+      "htf_liquidity": {
+        "available": true,
+        "key_levels": {
+          "PDH": 0.3661,
+          "PDL": 0.3405,
+          "PWH": 0.3889,
+          "PWL": 0.3076
+        },
+        "confluence": {
+          "hits": [],
+          "confidence_boost": 0.0
+        }
+      },
+      "options_sentiment": null,
+      "anomaly_self_history_pct": 0.5,
+      "raw_signals": {
+        "resonance": {
+          "score": -0.028,
+          "trends": {
+            "5m": {
+              "direction": 0.31,
+              "label": "多头趋势"
+            },
+            "15m": {
+              "direction": 0.239,
+              "label": "震荡/趋势不明"
+            },
+            "1h": {
+              "direction": -0.261,
+              "label": "空头趋势"
+            },
+            "4h": {
+              "direction": 0.367,
+              "label": "多头趋势"
+            },
+            "1d": {
+              "direction": -1.0,
+              "label": "空头趋势"
+            }
+          },
+          "aligned": false
+        },
+        "ict_smc": {
+          "score": 0.1,
+          "detail": {
+            "bos_choch": {
+              "signal": null,
+              "trend_guess": "up"
+            },
+            "fair_value_gaps": [
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 0.3424,
+                "zone_high": 0.3439,
+                "index": 260,
+                "filled": false
+              },
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 0.3462,
+                "zone_high": 0.3507,
+                "index": 262,
+                "filled": false
+              },
+              {
+                "type": "看跌FVG",
+                "direction": "short",
+                "zone_low": 0.354,
+                "zone_high": 0.3557,
+                "index": 292,
+                "filled": false
+              },
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 0.35,
+                "zone_high": 0.3501,
+                "index": 299,
+                "filled": false
+              }
+            ],
+            "order_blocks": [
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 0.3521,
+                "zone_high": 0.355,
+                "break_index": 283
+              },
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 0.3534,
+                "zone_high": 0.3561,
+                "break_index": 286
+              },
+              {
+                "type": "看跌订单块",
+                "direction": "short",
+                "zone_low": 0.3609,
+                "zone_high": 0.3661,
+                "break_index": 272
+              }
+            ],
+            "liquidity_sweep": null
+          }
+        },
+        "naked_k": {
+          "score": 1.0,
+          "patterns": [
+            {
+              "pattern": "长下影线(锤子/看涨拒绝)",
+              "direction": "long",
+              "strength": 1.0
+            },
+            {
+              "pattern": "内包线(蓄势待变盘)",
+              "direction": "neutral",
+              "strength": 0.5
+            }
+          ]
+        },
+        "funding": {
+          "score": 0.0,
+          "current_funding_pct": -0.0048,
+          "crowding": "正常范围",
+          "trend_note": ""
+        },
+        "open_interest": {
+          "score": 0.5,
+          "note": "价涨OI增:新多头进场,趋势健康",
+          "oi_change": 401740.5,
+          "oi_change_pct": 1.3645684499225825
+        },
+        "spot_perp": {
+          "score": 0.3,
+          "basis_pct": 0.0,
+          "notes": [
+            "永续CVD下降但现货CVD走平/上升:下跌主要是杠杆挤压,非真实抛售"
+          ]
+        },
+        "order_book_imbalance": {
+          "score": -0.021,
+          "raw_obi": -0.0103,
+          "exchanges_used": 2
+        },
+        "news_sentiment": {
+          "score": -0.3,
+          "matched_titles": []
+        }
+      },
+      "anomaly_market_pct": 0.553,
+      "anomaly_note": "自身历史排名前50%、全场强度排名前45%、OI变化量(张)约401,740.50"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "verdict": {
+        "total_score": 25.07,
+        "direction": "偏多",
+        "confidence": "低",
+        "contributions": {
+          "multi_tf_resonance": {
+            "score": 0.043,
+            "weight": 14,
+            "contribution": 0.6
+          },
+          "ict_smc_structure": {
+            "score": 0.0,
+            "weight": 27,
+            "contribution": 0.0
+          },
+          "price_action_naked_k": {
+            "score": 0.89,
+            "weight": 13,
+            "contribution": 11.57
+          },
+          "funding_rate": {
+            "score": 0.0,
+            "weight": 8,
+            "contribution": 0.0
+          },
+          "open_interest": {
+            "score": 0.5,
+            "weight": 22,
+            "contribution": 11.0
+          },
+          "spot_perp_basis": {
+            "score": 0.3,
+            "weight": 8,
+            "contribution": 2.4
+          },
+          "order_book_imbalance": {
+            "score": 0.017,
+            "weight": 6,
+            "contribution": 0.1
+          },
+          "news_sentiment": {
+            "score": -0.3,
+            "weight": 2,
+            "contribution": -0.6
+          }
+        },
+        "missing_modules": [
+          "macro_calendar",
+          "macro_market",
+          "etf_flow",
+          "trump_crypto_sentiment",
+          "options_skew"
+        ],
+        "weight_coverage_pct": 100.0
+      },
+      "plans": [],
+      "watchlist": [
+        {
+          "symbol": "SOLUSDT",
+          "line": "SMC精确入场(5m结构 → HTF流动性目标)",
+          "timeframe_basis": "5m",
+          "zone_type": "订单块(OB)",
+          "direction": "做多",
+          "entry_zone": [
+            60.82,
+            60.89
+          ],
+          "confirmation": "价格进入 60.82 ~ 60.89(订单块(OB))后,出现收盘价高于区间上沿的看涨确认K线,或该区间放量至近20根均量1.3倍以上",
+          "stop_loss": 60.682,
+          "stop_loss_pct": 0.284,
+          "stop_within_target_range": true,
+          "tp1": 61.14,
+          "tp1_is_fallback": false,
+          "tp1_risk_reward": 1.65,
+          "tp2": 62.51,
+          "tp2_is_fallback": false,
+          "tp2_risk_reward": 9.57,
+          "meets_rr_threshold": false,
+          "extreme_rr_achieved": false,
+          "entry_zone_is_fallback": false,
+          "volatility_sl_note": "止损缓冲已按波动率修正(ATR倍数=1.2)"
+        }
+      ],
+      "phase": {
+        "phase": "吸筹期",
+        "confidence": "中",
+        "reasoning": [
+          "价格横盘、OI小幅上升、成交量未剧烈放大 → 疑似底部吸筹"
+        ],
+        "suggestion": "可重点观察,不代表立即入场信号"
+      },
+      "volume_profile": {
+        "poc": 57.6875,
+        "vah": 59.93,
+        "val": 54.86,
+        "bin_size": 0.195
+      },
+      "volume_profile_note": "价格高于价值区(VAH以上),追高风险较大",
+      "liquidation_simulation": {
+        "note": "本模拟基于成交量聚集区+常见杠杆倍数推算,非交易所真实清算数据,仅供剧本参考",
+        "long_liquidation_clusters_top3": [
+          {
+            "price_level": 54.136875,
+            "density": 2,
+            "leverages_involved": [
+              10,
+              50
+            ]
+          },
+          {
+            "price_level": 49.6483,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          },
+          {
+            "price_level": 52.207188,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          }
+        ],
+        "short_liquidation_clusters_top3": [
+          {
+            "price_level": 60.150675,
+            "density": 2,
+            "leverages_involved": [
+              10,
+              100
+            ]
+          },
+          {
+            "price_level": 55.1343,
+            "density": 1,
+            "leverages_involved": [
+              100
+            ]
+          },
+          {
+            "price_level": 55.6829,
+            "density": 1,
+            "leverages_involved": [
+              50
+            ]
+          }
+        ]
+      },
+      "htf_liquidity": {
+        "available": true,
+        "key_levels": {
+          "PDH": 62.26,
+          "PDL": 58.78,
+          "PWH": 61.59,
+          "PWL": 52.91
+        },
+        "confluence": {
+          "hits": [],
+          "confidence_boost": 0.0
+        }
+      },
+      "options_sentiment": null,
+      "anomaly_self_history_pct": 0.75,
+      "raw_signals": {
+        "resonance": {
+          "score": 0.043,
+          "trends": {
+            "5m": {
+              "direction": 0.284,
+              "label": "多头趋势"
+            },
+            "15m": {
+              "direction": 0.25,
+              "label": "多头趋势"
+            },
+            "1h": {
+              "direction": -0.143,
+              "label": "震荡/趋势不明"
+            },
+            "4h": {
+              "direction": 0.549,
+              "label": "多头趋势"
+            },
+            "1d": {
+              "direction": -0.4,
+              "label": "空头趋势"
+            }
+          },
+          "aligned": false
+        },
+        "ict_smc": {
+          "score": 0.0,
+          "detail": {
+            "bos_choch": {
+              "signal": null,
+              "trend_guess": "down"
+            },
+            "fair_value_gaps": [
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 59.21,
+                "zone_high": 59.35,
+                "index": 260,
+                "filled": false
+              },
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 60.42,
+                "zone_high": 60.86,
+                "index": 277,
+                "filled": false
+              },
+              {
+                "type": "看跌FVG",
+                "direction": "short",
+                "zone_low": 61.83,
+                "zone_high": 62.12,
+                "index": 292,
+                "filled": false
+              },
+              {
+                "type": "看跌FVG",
+                "direction": "short",
+                "zone_low": 61.2,
+                "zone_high": 61.27,
+                "index": 293,
+                "filled": false
+              }
+            ],
+            "order_blocks": [
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 61.26,
+                "zone_high": 61.47,
+                "break_index": 283
+              },
+              {
+                "type": "看跌订单块",
+                "direction": "short",
+                "zone_low": 61.37,
+                "zone_high": 61.91,
+                "break_index": 273
+              }
+            ],
+            "liquidity_sweep": null
+          }
+        },
+        "naked_k": {
+          "score": 0.89,
+          "patterns": [
+            {
+              "pattern": "看涨吞没",
+              "direction": "long",
+              "strength": 0.89
+            }
+          ]
+        },
+        "funding": {
+          "score": 0.0,
+          "current_funding_pct": -0.001,
+          "crowding": "正常范围",
+          "trend_note": ""
+        },
+        "open_interest": {
+          "score": 0.5,
+          "note": "价涨OI增:新多头进场,趋势健康",
+          "oi_change": 463565.7400000002,
+          "oi_change_pct": 4.999002746024884
+        },
+        "spot_perp": {
+          "score": 0.3,
+          "basis_pct": -0.0654,
+          "notes": [
+            "永续CVD下降但现货CVD走平/上升:下跌主要是杠杆挤压,非真实抛售"
+          ]
+        },
+        "order_book_imbalance": {
+          "score": 0.017,
+          "raw_obi": 0.0085,
+          "exchanges_used": 2
+        },
+        "news_sentiment": {
+          "score": -0.3,
+          "matched_titles": []
+        }
+      },
+      "anomaly_market_pct": 0.684,
+      "anomaly_note": "自身历史排名前25%、全场强度排名前32%、OI变化量(张)约463,565.74"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "verdict": {
+        "total_score": 20.31,
+        "direction": "偏多",
+        "confidence": "低",
+        "contributions": {
+          "multi_tf_resonance": {
+            "score": 0.107,
+            "weight": 14,
+            "contribution": 1.5
+          },
+          "ict_smc_structure": {
+            "score": 0.1,
+            "weight": 27,
+            "contribution": 2.7
+          },
+          "price_action_naked_k": {
+            "score": 0.0,
+            "weight": 13,
+            "contribution": 0.0
+          },
+          "funding_rate": {
+            "score": 0.0,
+            "weight": 8,
+            "contribution": 0.0
+          },
+          "open_interest": {
+            "score": 0.5,
+            "weight": 22,
+            "contribution": 11.0
+          },
+          "spot_perp_basis": {
+            "score": 0.0,
+            "weight": 8,
+            "contribution": 0.0
+          },
+          "order_book_imbalance": {
+            "score": 0.985,
+            "weight": 6,
+            "contribution": 5.91
+          },
+          "news_sentiment": {
+            "score": -0.4,
+            "weight": 2,
+            "contribution": -0.8
+          }
+        },
+        "missing_modules": [
+          "macro_calendar",
+          "macro_market",
+          "etf_flow",
+          "trump_crypto_sentiment"
+        ],
+        "weight_coverage_pct": 100.0
+      },
+      "plans": [],
+      "watchlist": [
+        {
+          "symbol": "BTCUSDT",
+          "line": "SMC精确入场(5m结构 → HTF流动性目标)",
+          "timeframe_basis": "5m",
+          "zone_type": "订单块(OB)",
+          "direction": "做多",
+          "entry_zone": [
+            49425.0,
+            49433.9
+          ],
+          "confirmation": "价格进入 49425 ~ 49433.9(订单块(OB))后,出现收盘价高于区间上沿的看涨确认K线,或该区间放量至近20根均量1.3倍以上",
+          "stop_loss": 49307.545714,
+          "stop_loss_pct": 0.247,
+          "stop_within_target_range": true,
+          "tp1": 49580.0,
+          "tp1_is_fallback": false,
+          "tp1_risk_reward": 1.23,
+          "tp2": 51104.4,
+          "tp2_is_fallback": false,
+          "tp2_risk_reward": 13.74,
+          "meets_rr_threshold": false,
+          "extreme_rr_achieved": true,
+          "entry_zone_is_fallback": false,
+          "volatility_sl_note": "止损缓冲已按波动率修正(ATR倍数=1.2)"
+        }
+      ],
+      "phase": {
+        "phase": "阶段特征不明显",
+        "confidence": "低",
+        "reasoning": [
+          "未匹配到六个典型阶段组合中的任何一个,可能处于过渡状态"
+        ]
+      },
+      "volume_profile": {
+        "poc": 45188.497,
+        "vah": 47560.958,
+        "val": 44124.98,
+        "bin_size": 163.618
+      },
+      "volume_profile_note": "价格高于价值区(VAH以上),追高风险较大",
+      "liquidation_simulation": {
+        "note": "本模拟基于成交量聚集区+常见杠杆倍数推算,非交易所真实清算数据,仅供剧本参考",
+        "long_liquidation_clusters_top3": [
+          {
+            "price_level": 43535.002453,
+            "density": 2,
+            "leverages_involved": [
+              25,
+              50
+            ]
+          },
+          {
+            "price_level": 39933.1069,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          },
+          {
+            "price_level": 40895.589785,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          }
+        ],
+        "short_liquidation_clusters_top3": [
+          {
+            "price_level": 45767.839378,
+            "density": 2,
+            "leverages_involved": [
+              25,
+              50
+            ]
+          },
+          {
+            "price_level": 48295.612735,
+            "density": 2,
+            "leverages_involved": [
+              10,
+              50
+            ]
+          },
+          {
+            "price_level": 44345.6049,
+            "density": 1,
+            "leverages_involved": [
+              100
+            ]
+          }
+        ]
+      },
+      "htf_liquidity": {
+        "available": true,
+        "key_levels": {
+          "PDH": 49949.6,
+          "PDL": 46880.0,
+          "PWH": 48006.0,
+          "PWL": 42488.8
+        },
+        "confluence": {
+          "hits": [],
+          "confidence_boost": 0.0
+        }
+      },
+      "options_sentiment": {
+        "available": true,
+        "nearest_expiry": "29JAN27",
+        "index_price": 49659.26,
+        "iv_skew_approx": 0.0,
+        "avg_put_iv": 57.417,
+        "avg_call_iv": 57.417,
+        "put_call_oi_ratio": 0.784,
+        "sample_size": {
+          "puts": 15,
+          "calls": 15
+        }
+      },
+      "anomaly_self_history_pct": 0.75,
+      "raw_signals": {
+        "resonance": {
+          "score": 0.107,
+          "trends": {
+            "5m": {
+              "direction": 0.295,
+              "label": "多头趋势"
+            },
+            "15m": {
+              "direction": 0.281,
+              "label": "多头趋势"
+            },
+            "1h": {
+              "direction": 0.546,
+              "label": "多头趋势"
+            },
+            "4h": {
+              "direction": 0.615,
+              "label": "多头趋势"
+            },
+            "1d": {
+              "direction": -0.4,
+              "label": "空头趋势"
+            }
+          },
+          "aligned": false
+        },
+        "ict_smc": {
+          "score": 0.1,
+          "detail": {
+            "bos_choch": {
+              "signal": null,
+              "trend_guess": "range"
+            },
+            "fair_value_gaps": [
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 47274.7,
+                "zone_high": 47520.0,
+                "index": 260,
+                "filled": false
+              },
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 47871.1,
+                "zone_high": 48030.2,
+                "index": 263,
+                "filled": false
+              },
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 48587.6,
+                "zone_high": 48983.2,
+                "index": 277,
+                "filled": false
+              },
+              {
+                "type": "看跌FVG",
+                "direction": "short",
+                "zone_low": 49868.1,
+                "zone_high": 50137.4,
+                "index": 292,
+                "filled": false
+              }
+            ],
+            "order_blocks": [
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 46975.6,
+                "zone_high": 47150.0,
+                "break_index": 259
+              },
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 49185.8,
+                "zone_high": 49353.1,
+                "break_index": 283
+              }
+            ],
+            "liquidity_sweep": null
+          }
+        },
+        "naked_k": {
+          "score": 0.0,
+          "patterns": []
+        },
+        "funding": {
+          "score": 0.0,
+          "current_funding_pct": 0.0096,
+          "crowding": "正常范围",
+          "trend_note": ""
+        },
+        "open_interest": {
+          "score": 0.5,
+          "note": "价涨OI增:新多头进场,趋势健康",
+          "oi_change": 2873.2620000000024,
+          "oi_change_pct": 2.5512853722929396
+        },
+        "spot_perp": {
+          "score": 0.0,
+          "basis_pct": -0.0841,
+          "notes": []
+        },
+        "order_book_imbalance": {
+          "score": 0.985,
+          "raw_obi": 0.4927,
+          "exchanges_used": 2
+        },
+        "news_sentiment": {
+          "score": -0.4,
+          "matched_titles": [
+            "Bitcoin went mainstream, but can it stay revolutionary?",
+            "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+            "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+            "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+            "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks"
+          ]
+        }
+      },
+      "anomaly_market_pct": 0.605,
+      "anomaly_note": "自身历史排名前25%、全场强度排名前40%、OI变化量(张)约2,873.26"
+    },
+    {
+      "symbol": "STRKUSDT",
+      "verdict": {
+        "total_score": 19.93,
+        "direction": "偏多",
+        "confidence": "低",
+        "contributions": {
+          "multi_tf_resonance": {
+            "score": 0.665,
+            "weight": 14,
+            "contribution": 9.31
+          },
+          "ict_smc_structure": {
+            "score": 0.5,
+            "weight": 27,
+            "contribution": 13.5
+          },
+          "price_action_naked_k": {
+            "score": 0.0,
+            "weight": 13,
+            "contribution": 0.0
+          },
+          "funding_rate": {
+            "score": 0.0,
+            "weight": 8,
+            "contribution": 0.0
+          },
+          "open_interest": {
+            "score": -0.2,
+            "weight": 22,
+            "contribution": -4.4
+          },
+          "spot_perp_basis": {
+            "score": 0.2,
+            "weight": 8,
+            "contribution": 1.6
+          },
+          "order_book_imbalance": {
+            "score": 0.087,
+            "weight": 6,
+            "contribution": 0.52
+          },
+          "news_sentiment": {
+            "score": -0.3,
+            "weight": 2,
+            "contribution": -0.6
+          }
+        },
+        "missing_modules": [
+          "macro_calendar",
+          "macro_market",
+          "etf_flow",
+          "trump_crypto_sentiment",
+          "options_skew"
+        ],
+        "weight_coverage_pct": 100.0
+      },
+      "plans": [],
+      "watchlist": [
+        {
+          "symbol": "STRKUSDT",
+          "line": "SMC精确入场(5m结构 → HTF流动性目标)",
+          "timeframe_basis": "5m",
+          "zone_type": "失衡缺口(FVG)",
+          "direction": "做多",
+          "entry_zone": [
+            0.06239,
+            0.06252
+          ],
+          "confirmation": "价格进入 0.06239 ~ 0.06252(失衡缺口(FVG))后,出现收盘价高于区间上沿的看涨确认K线,或该区间放量至近20根均量1.3倍以上",
+          "stop_loss": 0.06174,
+          "stop_loss_pct": 1.145,
+          "stop_within_target_range": true,
+          "tp1": 0.06366,
+          "tp1_is_fallback": false,
+          "tp1_risk_reward": 1.69,
+          "tp2": 0.06367,
+          "tp2_is_fallback": false,
+          "tp2_risk_reward": 1.7,
+          "meets_rr_threshold": false,
+          "extreme_rr_achieved": false,
+          "entry_zone_is_fallback": false,
+          "volatility_sl_note": "止损缓冲已按波动率修正(ATR倍数=1.44)"
+        }
+      ],
+      "phase": {
+        "phase": "阶段特征不明显",
+        "confidence": "低",
+        "reasoning": [
+          "未匹配到六个典型阶段组合中的任何一个,可能处于过渡状态"
+        ]
+      },
+      "volume_profile": {
+        "poc": 0.042571,
+        "vah": 0.053484,
+        "val": 0.037894,
+        "bin_size": 0.000624
+      },
+      "volume_profile_note": "价格高于价值区(VAH以上),追高风险较大",
+      "liquidation_simulation": {
+        "note": "本模拟基于成交量聚集区+常见杠杆倍数推算,非交易所真实清算数据,仅供剧本参考",
+        "long_liquidation_clusters_top3": [
+          {
+            "price_level": 0.034294,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          },
+          {
+            "price_level": 0.036568,
+            "density": 1,
+            "leverages_involved": [
+              25
+            ]
+          },
+          {
+            "price_level": 0.037326,
+            "density": 1,
+            "leverages_involved": [
+              50
+            ]
+          }
+        ],
+        "short_liquidation_clusters_top3": [
+          {
+            "price_level": 0.038083,
+            "density": 1,
+            "leverages_involved": [
+              100
+            ]
+          },
+          {
+            "price_level": 0.038462,
+            "density": 1,
+            "leverages_involved": [
+              50
+            ]
+          },
+          {
+            "price_level": 0.03922,
+            "density": 1,
+            "leverages_involved": [
+              25
+            ]
+          }
+        ]
+      },
+      "htf_liquidity": {
+        "available": true,
+        "key_levels": {
+          "PDH": 0.06845,
+          "PDL": 0.05343,
+          "PWH": 0.05548,
+          "PWL": 0.03745
+        },
+        "confluence": {
+          "hits": [],
+          "confidence_boost": 0.0
+        }
+      },
+      "options_sentiment": null,
+      "anomaly_self_history_pct": null,
+      "raw_signals": {
+        "resonance": {
+          "score": 0.665,
+          "trends": {
+            "5m": {
+              "direction": 0.36,
+              "label": "多头趋势"
+            },
+            "15m": {
+              "direction": 0.144,
+              "label": "震荡/趋势不明"
+            },
+            "1h": {
+              "direction": 0.821,
+              "label": "多头趋势"
+            },
+            "4h": {
+              "direction": 1.0,
+              "label": "多头趋势"
+            },
+            "1d": {
+              "direction": 1.0,
+              "label": "多头趋势"
+            }
+          },
+          "aligned": true
+        },
+        "ict_smc": {
+          "score": 0.5,
+          "detail": {
+            "bos_choch": {
+              "signal": "CHoCH_看涨反转",
+              "direction": "long",
+              "level": 0.06279
+            },
+            "fair_value_gaps": [
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 0.05443,
+                "zone_high": 0.05489,
+                "index": 260,
+                "filled": false
+              },
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 0.05553,
+                "zone_high": 0.05694,
+                "index": 263,
+                "filled": false
+              },
+              {
+                "type": "看跌FVG",
+                "direction": "short",
+                "zone_low": 0.06488,
+                "zone_high": 0.06547,
+                "index": 285,
+                "filled": false
+              }
+            ],
+            "order_blocks": [
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 0.06023,
+                "zone_high": 0.06099,
+                "break_index": 299
+              },
+              {
+                "type": "看跌订单块",
+                "direction": "short",
+                "zone_low": 0.06301,
+                "zone_high": 0.06428,
+                "break_index": 291
+              },
+              {
+                "type": "看跌订单块",
+                "direction": "short",
+                "zone_low": 0.06301,
+                "zone_high": 0.06428,
+                "break_index": 291
+              }
+            ],
+            "liquidity_sweep": null
+          }
+        },
+        "naked_k": {
+          "score": 0.0,
+          "patterns": []
+        },
+        "funding": {
+          "score": 0.0,
+          "current_funding_pct": 0.0002,
+          "crowding": "正常范围",
+          "trend_note": ""
+        },
+        "open_interest": {
+          "score": -0.2,
+          "note": "价涨OI减:空头平仓驱动,谨慎追高",
+          "oi_change": -94094525.39999998,
+          "oi_change_pct": -11.832573308228232
+        },
+        "spot_perp": {
+          "score": 0.2,
+          "basis_pct": -0.1112,
+          "notes": [
+            "永续对现货贴水-0.11%,情绪偏冷/存在恐慌"
+          ]
+        },
+        "order_book_imbalance": {
+          "score": 0.087,
+          "raw_obi": 0.0434,
+          "exchanges_used": 2
+        },
+        "news_sentiment": {
+          "score": -0.3,
+          "matched_titles": []
+        }
+      },
+      "anomaly_market_pct": 0.184,
+      "anomaly_note": "全场强度排名靠后、OI变化量(张)约-94,094,525.40"
+    },
+    {
+      "symbol": "SUPERUSDT",
+      "verdict": {
+        "total_score": 18.85,
+        "direction": "偏多",
+        "confidence": "低",
+        "contributions": {
+          "multi_tf_resonance": {
+            "score": 0.153,
+            "weight": 14,
+            "contribution": 2.14
+          },
+          "ict_smc_structure": {
+            "score": 0.0,
+            "weight": 27,
+            "contribution": 0.0
+          },
+          "price_action_naked_k": {
+            "score": 0.58,
+            "weight": 13,
+            "contribution": 7.54
+          },
+          "funding_rate": {
+            "score": 0.7,
+            "weight": 8,
+            "contribution": 5.6
+          },
+          "open_interest": {
+            "score": 0.0,
+            "weight": 22,
+            "contribution": 0.0
+          },
+          "spot_perp_basis": {
+            "score": 0.2,
+            "weight": 8,
+            "contribution": 1.6
+          },
+          "order_book_imbalance": {
+            "score": 0.428,
+            "weight": 6,
+            "contribution": 2.57
+          },
+          "news_sentiment": {
+            "score": -0.3,
+            "weight": 2,
+            "contribution": -0.6
+          }
+        },
+        "missing_modules": [
+          "macro_calendar",
+          "macro_market",
+          "etf_flow",
+          "trump_crypto_sentiment",
+          "options_skew"
+        ],
+        "weight_coverage_pct": 100.0
+      },
+      "plans": [
+        {
+          "symbol": "SUPERUSDT",
+          "line": "SMC精确入场(5m结构 → HTF流动性目标)",
+          "timeframe_basis": "5m",
+          "zone_type": "订单块(OB)",
+          "direction": "做多",
+          "entry_zone": [
+            0.10224,
+            0.10241
+          ],
+          "confirmation": "价格进入 0.10224 ~ 0.10241(订单块(OB))后,出现收盘价高于区间上沿的看涨确认K线,或该区间放量至近20根均量1.3倍以上",
+          "stop_loss": 0.101336,
+          "stop_loss_pct": 0.967,
+          "stop_within_target_range": true,
+          "tp1": 0.11251,
+          "tp1_is_fallback": false,
+          "tp1_risk_reward": 10.3,
+          "tp2": 0.112216,
+          "tp2_is_fallback": true,
+          "tp2_risk_reward": 10.0,
+          "meets_rr_threshold": true,
+          "extreme_rr_achieved": true,
+          "entry_zone_is_fallback": false,
+          "volatility_sl_note": "止损缓冲已按波动率修正(ATR倍数=1.44)"
+        }
+      ],
+      "watchlist": [],
+      "phase": {
+        "phase": "阶段特征不明显",
+        "confidence": "低",
+        "reasoning": [
+          "未匹配到六个典型阶段组合中的任何一个,可能处于过渡状态"
+        ]
+      },
+      "volume_profile": {
+        "poc": 0.109531,
+        "vah": 0.114718,
+        "val": 0.101152,
+        "bin_size": 0.000798
+      },
+      "volume_profile_note": "价格处于价值区(VAH~VAL)内,属于公允价值区间,双向都有交易者认可",
+      "liquidation_simulation": {
+        "note": "本模拟基于成交量聚集区+常见杠杆倍数推算,非交易所真实清算数据,仅供剧本参考",
+        "long_liquidation_clusters_top3": [
+          {
+            "price_level": 0.091543,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          },
+          {
+            "price_level": 0.097612,
+            "density": 1,
+            "leverages_involved": [
+              25
+            ]
+          },
+          {
+            "price_level": 0.099126,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          }
+        ],
+        "short_liquidation_clusters_top3": [
+          {
+            "price_level": 0.110967,
+            "density": 2,
+            "leverages_involved": [
+              10,
+              50
+            ]
+          },
+          {
+            "price_level": 0.101658,
+            "density": 1,
+            "leverages_involved": [
+              100
+            ]
+          },
+          {
+            "price_level": 0.102669,
+            "density": 1,
+            "leverages_involved": [
+              50
+            ]
+          }
+        ]
+      },
+      "htf_liquidity": {
+        "available": true,
+        "key_levels": {
+          "PDH": 0.09285,
+          "PDL": 0.08631,
+          "PWH": 0.09608,
+          "PWL": 0.08438
+        },
+        "confluence": {
+          "hits": [],
+          "confidence_boost": 0.0
+        }
+      },
+      "options_sentiment": null,
+      "anomaly_self_history_pct": null,
+      "raw_signals": {
+        "resonance": {
+          "score": 0.153,
+          "trends": {
+            "5m": {
+              "direction": 0.276,
+              "label": "多头趋势"
+            },
+            "15m": {
+              "direction": 0.344,
+              "label": "多头趋势"
+            },
+            "1h": {
+              "direction": 1.0,
+              "label": "多头趋势"
+            },
+            "4h": {
+              "direction": 0.695,
+              "label": "多头趋势"
+            },
+            "1d": {
+              "direction": -0.4,
+              "label": "空头趋势"
+            }
+          },
+          "aligned": false
+        },
+        "ict_smc": {
+          "score": 0.0,
+          "detail": {
+            "bos_choch": {
+              "signal": null,
+              "trend_guess": "range"
+            },
+            "fair_value_gaps": [
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 0.09013,
+                "zone_high": 0.09129,
+                "index": 277,
+                "filled": false
+              },
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 0.09116,
+                "zone_high": 0.09191,
+                "index": 283,
+                "filled": false
+              },
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 0.09206,
+                "zone_high": 0.10268,
+                "index": 284,
+                "filled": false
+              },
+              {
+                "type": "看跌FVG",
+                "direction": "short",
+                "zone_low": 0.10628,
+                "zone_high": 0.10733,
+                "index": 290,
+                "filled": false
+              },
+              {
+                "type": "看跌FVG",
+                "direction": "short",
+                "zone_low": 0.10253,
+                "zone_high": 0.1041,
+                "index": 292,
+                "filled": false
+              }
+            ],
+            "order_blocks": [
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 0.09083,
+                "zone_high": 0.09151,
+                "break_index": 283
+              },
+              {
+                "type": "看跌订单块",
+                "direction": "short",
+                "zone_low": 0.08687,
+                "zone_high": 0.08716,
+                "break_index": 257
+              }
+            ],
+            "liquidity_sweep": null
+          }
+        },
+        "naked_k": {
+          "score": 0.58,
+          "patterns": [
+            {
+              "pattern": "长下影线(锤子/看涨拒绝)",
+              "direction": "long",
+              "strength": 0.58
+            }
+          ]
+        },
+        "funding": {
+          "score": 0.7,
+          "current_funding_pct": -0.3383,
+          "crowding": "极端,挤压风险较高",
+          "trend_note": "费率持续走低,空头拥挤度上升"
+        },
+        "open_interest": {
+          "score": 0.0,
+          "note": "OI历史快照不足(需连续跑批才能计算背离),本轮仅记录当前OI用于下次对比",
+          "oi_now": 43852967.0
+        },
+        "spot_perp": {
+          "score": 0.2,
+          "basis_pct": -1.0725,
+          "notes": [
+            "永续对现货贴水-1.07%,情绪偏冷/存在恐慌"
+          ]
+        },
+        "order_book_imbalance": {
+          "score": 0.428,
+          "raw_obi": 0.2138,
+          "exchanges_used": 1
+        },
+        "news_sentiment": {
+          "score": -0.3,
+          "matched_titles": []
+        }
+      },
+      "anomaly_market_pct": null,
+      "anomaly_note": "样本不足,暂无排名参考"
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "verdict": {
+        "total_score": 18.4,
+        "direction": "偏多",
+        "confidence": "低",
+        "contributions": {
+          "multi_tf_resonance": {
+            "score": -0.025,
+            "weight": 14,
+            "contribution": -0.35
+          },
+          "ict_smc_structure": {
+            "score": 0.0,
+            "weight": 27,
+            "contribution": 0.0
+          },
+          "price_action_naked_k": {
+            "score": 0.86,
+            "weight": 13,
+            "contribution": 11.18
+          },
+          "funding_rate": {
+            "score": -0.1,
+            "weight": 8,
+            "contribution": -0.8
+          },
+          "open_interest": {
+            "score": 0.5,
+            "weight": 22,
+            "contribution": 11.0
+          },
+          "spot_perp_basis": {
+            "score": -0.3,
+            "weight": 8,
+            "contribution": -2.4
+          },
+          "order_book_imbalance": {
+            "score": 0.061,
+            "weight": 6,
+            "contribution": 0.37
+          },
+          "news_sentiment": {
+            "score": -0.3,
+            "weight": 2,
+            "contribution": -0.6
+          }
+        },
+        "missing_modules": [
+          "macro_calendar",
+          "macro_market",
+          "etf_flow",
+          "trump_crypto_sentiment",
+          "options_skew"
+        ],
+        "weight_coverage_pct": 100.0
+      },
+      "plans": [],
+      "watchlist": [
+        {
+          "symbol": "AVAXUSDT",
+          "line": "SMC精确入场(5m结构 → HTF流动性目标)",
+          "timeframe_basis": "5m",
+          "zone_type": "失衡缺口(FVG)",
+          "direction": "做多",
+          "entry_zone": [
+            5.901,
+            5.907
+          ],
+          "confirmation": "价格进入 5.901 ~ 5.907(失衡缺口(FVG))后,出现收盘价高于区间上沿的看涨确认K线,或该区间放量至近20根均量1.3倍以上",
+          "stop_loss": 5.890114,
+          "stop_loss_pct": 0.235,
+          "stop_within_target_range": true,
+          "tp1": 5.944,
+          "tp1_is_fallback": false,
+          "tp1_risk_reward": 2.88,
+          "tp2": 6.042857,
+          "tp2_is_fallback": true,
+          "tp2_risk_reward": 10.0,
+          "meets_rr_threshold": false,
+          "extreme_rr_achieved": true,
+          "entry_zone_is_fallback": false,
+          "volatility_sl_note": "止损缓冲已按波动率修正(ATR倍数=1.2)"
+        }
+      ],
+      "phase": {
+        "phase": "派发期",
+        "confidence": "低",
+        "reasoning": [
+          "高位横盘、OI与价格出现背离、现货端呈流出特征 → 疑似派发"
+        ],
+        "suggestion": "不建议在此阶段接多单(不接飞刀)"
+      },
+      "volume_profile": {
+        "poc": 5.93495,
+        "vah": 6.0554,
+        "val": 5.60572,
+        "bin_size": 0.01606
+      },
+      "volume_profile_note": "价格处于价值区(VAH~VAL)内,属于公允价值区间,双向都有交易者认可",
+      "liquidation_simulation": {
+        "note": "本模拟基于成交量聚集区+常见杠杆倍数推算,非交易所真实清算数据,仅供剧本参考",
+        "long_liquidation_clusters_top3": [
+          {
+            "price_level": 5.844693,
+            "density": 2,
+            "leverages_involved": [
+              25,
+              50
+            ]
+          },
+          {
+            "price_level": 5.073177,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          },
+          {
+            "price_level": 5.37113,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          }
+        ],
+        "short_liquidation_clusters_top3": [
+          {
+            "price_level": 6.142389,
+            "density": 3,
+            "leverages_involved": [
+              10,
+              25,
+              50
+            ]
+          },
+          {
+            "price_level": 5.633749,
+            "density": 1,
+            "leverages_involved": [
+              100
+            ]
+          },
+          {
+            "price_level": 5.689806,
+            "density": 1,
+            "leverages_involved": [
+              50
+            ]
+          }
+        ]
+      },
+      "htf_liquidity": {
+        "available": true,
+        "key_levels": {
+          "PDH": 6.122,
+          "PDL": 5.806,
+          "PWH": 6.216,
+          "PWL": 5.413
+        },
+        "confluence": {
+          "hits": [],
+          "confidence_boost": 0.0
+        }
+      },
+      "options_sentiment": null,
+      "anomaly_self_history_pct": 1.0,
+      "raw_signals": {
+        "resonance": {
+          "score": -0.025,
+          "trends": {
+            "5m": {
+              "direction": 0.287,
+              "label": "多头趋势"
+            },
+            "15m": {
+              "direction": 0.238,
+              "label": "震荡/趋势不明"
+            },
+            "1h": {
+              "direction": -0.219,
+              "label": "震荡/趋势不明"
+            },
+            "4h": {
+              "direction": 0.381,
+              "label": "多头趋势"
+            },
+            "1d": {
+              "direction": -1.0,
+              "label": "空头趋势"
+            }
+          },
+          "aligned": false
+        },
+        "ict_smc": {
+          "score": 0.0,
+          "detail": {
+            "bos_choch": {
+              "signal": null,
+              "trend_guess": "range"
+            },
+            "fair_value_gaps": [
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 5.794,
+                "zone_high": 5.795,
+                "index": 253,
+                "filled": false
+              },
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 5.833,
+                "zone_high": 5.851,
+                "index": 260,
+                "filled": false
+              },
+              {
+                "type": "看跌FVG",
+                "direction": "short",
+                "zone_low": 5.977,
+                "zone_high": 6.005,
+                "index": 292,
+                "filled": false
+              },
+              {
+                "type": "看跌FVG",
+                "direction": "short",
+                "zone_low": 5.929,
+                "zone_high": 5.934,
+                "index": 293,
+                "filled": false
+              }
+            ],
+            "order_blocks": [
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 5.851,
+                "zone_high": 5.868,
+                "break_index": 261
+              },
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 5.948,
+                "zone_high": 5.959,
+                "break_index": 268
+              },
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 5.948,
+                "zone_high": 5.961,
+                "break_index": 285
+              },
+              {
+                "type": "看跌订单块",
+                "direction": "short",
+                "zone_low": 5.991,
+                "zone_high": 6.122,
+                "break_index": 273
+              },
+              {
+                "type": "看跌订单块",
+                "direction": "short",
+                "zone_low": 6.037,
+                "zone_high": 6.078,
+                "break_index": 292
+              }
+            ],
+            "liquidity_sweep": null
+          }
+        },
+        "naked_k": {
+          "score": 0.86,
+          "patterns": [
+            {
+              "pattern": "长下影线(锤子/看涨拒绝)",
+              "direction": "long",
+              "strength": 0.86
+            },
+            {
+              "pattern": "内包线(蓄势待变盘)",
+              "direction": "neutral",
+              "strength": 0.5
+            }
+          ]
+        },
+        "funding": {
+          "score": -0.1,
+          "current_funding_pct": 0.01,
+          "crowding": "正常范围",
+          "trend_note": "费率持续走高,多头拥挤度上升"
+        },
+        "open_interest": {
+          "score": 0.5,
+          "note": "价涨OI增:新多头进场,趋势健康",
+          "oi_change": 194916.0,
+          "oi_change_pct": 2.665686000854208
+        },
+        "spot_perp": {
+          "score": -0.3,
+          "basis_pct": -0.0676,
+          "notes": [
+            "永续CVD上升但现货CVD走平/下降:上涨由杠杆驱动,真实需求不足"
+          ]
+        },
+        "order_book_imbalance": {
+          "score": 0.061,
+          "raw_obi": 0.0303,
+          "exchanges_used": 2
+        },
+        "news_sentiment": {
+          "score": -0.3,
+          "matched_titles": []
+        }
+      },
+      "anomaly_market_pct": 0.632,
+      "anomaly_note": "自身历史排名前0%、全场强度排名前37%、OI变化量(张)约194,916.00"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "verdict": {
+        "total_score": 16.84,
+        "direction": "偏多",
+        "confidence": "低",
+        "contributions": {
+          "multi_tf_resonance": {
+            "score": 0.648,
+            "weight": 14,
+            "contribution": 9.07
+          },
+          "ict_smc_structure": {
+            "score": 0.1,
+            "weight": 27,
+            "contribution": 2.7
+          },
+          "price_action_naked_k": {
+            "score": 0.71,
+            "weight": 13,
+            "contribution": 9.23
+          },
+          "funding_rate": {
+            "score": -0.1,
+            "weight": 8,
+            "contribution": -0.8
+          },
+          "open_interest": {
+            "score": 0.0,
+            "weight": 22,
+            "contribution": 0.0
+          },
+          "spot_perp_basis": {
+            "score": 0.0,
+            "weight": 8,
+            "contribution": 0.0
+          },
+          "order_book_imbalance": {
+            "score": -0.46,
+            "weight": 6,
+            "contribution": -2.76
+          },
+          "news_sentiment": {
+            "score": -0.3,
+            "weight": 2,
+            "contribution": -0.6
+          }
+        },
+        "missing_modules": [
+          "macro_calendar",
+          "macro_market",
+          "etf_flow",
+          "trump_crypto_sentiment",
+          "options_skew"
+        ],
+        "weight_coverage_pct": 100.0
+      },
+      "plans": [],
+      "watchlist": [
+        {
+          "symbol": "CAPUSDT",
+          "line": "SMC精确入场(5m结构 → HTF流动性目标)",
+          "timeframe_basis": "5m",
+          "zone_type": "订单块(OB)",
+          "direction": "做多",
+          "entry_zone": [
+            0.10494,
+            0.10532
+          ],
+          "confirmation": "价格进入 0.10494 ~ 0.10532(订单块(OB))后,出现收盘价高于区间上沿的看涨确认K线,或该区间放量至近20根均量1.3倍以上",
+          "stop_loss": 0.104426,
+          "stop_loss_pct": 0.67,
+          "stop_within_target_range": true,
+          "tp1": 0.1058,
+          "tp1_is_fallback": false,
+          "tp1_risk_reward": 0.95,
+          "tp2": 0.10964,
+          "tp2_is_fallback": false,
+          "tp2_risk_reward": 6.4,
+          "meets_rr_threshold": false,
+          "extreme_rr_achieved": false,
+          "entry_zone_is_fallback": false,
+          "volatility_sl_note": "止损缓冲已按波动率修正(ATR倍数=1.2)"
+        }
+      ],
+      "phase": {
+        "phase": "阶段特征不明显",
+        "confidence": "低",
+        "reasoning": [
+          "未匹配到六个典型阶段组合中的任何一个,可能处于过渡状态"
+        ]
+      },
+      "volume_profile": {
+        "poc": 0.091362,
+        "vah": 0.111048,
+        "val": 0.082538,
+        "bin_size": 0.001358
+      },
+      "volume_profile_note": "价格处于价值区(VAH~VAL)内,属于公允价值区间,双向都有交易者认可",
+      "liquidation_simulation": {
+        "note": "本模拟基于成交量聚集区+常见杠杆倍数推算,非交易所真实清算数据,仅供剧本参考",
+        "long_liquidation_clusters_top3": [
+          {
+            "price_level": 0.074697,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          },
+          {
+            "price_level": 0.079649,
+            "density": 1,
+            "leverages_involved": [
+              25
+            ]
+          },
+          {
+            "price_level": 0.0813,
+            "density": 1,
+            "leverages_involved": [
+              50
+            ]
+          }
+        ],
+        "short_liquidation_clusters_top3": [
+          {
+            "price_level": 0.082951,
+            "density": 1,
+            "leverages_involved": [
+              100
+            ]
+          },
+          {
+            "price_level": 0.083776,
+            "density": 1,
+            "leverages_involved": [
+              50
+            ]
+          },
+          {
+            "price_level": 0.085427,
+            "density": 1,
+            "leverages_involved": [
+              25
+            ]
+          }
+        ]
+      },
+      "htf_liquidity": {
+        "available": true,
+        "key_levels": {
+          "PDH": 0.11163,
+          "PDL": 0.08926,
+          "PWH": 0.14363,
+          "PWL": 0.07575
+        },
+        "confluence": {
+          "hits": [],
+          "confidence_boost": 0.0
+        }
+      },
+      "options_sentiment": null,
+      "anomaly_self_history_pct": null,
+      "raw_signals": {
+        "resonance": {
+          "score": 0.648,
+          "trends": {
+            "5m": {
+              "direction": 0.485,
+              "label": "多头趋势"
+            },
+            "15m": {
+              "direction": 0.751,
+              "label": "多头趋势"
+            },
+            "1h": {
+              "direction": 0.879,
+              "label": "多头趋势"
+            },
+            "4h": {
+              "direction": 0.124,
+              "label": "震荡/趋势不明"
+            },
+            "1d": {
+              "direction": 1.0,
+              "label": "多头趋势"
+            }
+          },
+          "aligned": true
+        },
+        "ict_smc": {
+          "score": 0.1,
+          "detail": {
+            "bos_choch": {
+              "signal": null,
+              "trend_guess": "up"
+            },
+            "fair_value_gaps": [
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 0.0881,
+                "zone_high": 0.09105,
+                "index": 250,
+                "filled": false
+              }
+            ],
+            "order_blocks": [
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 0.09465,
+                "zone_high": 0.0966,
+                "break_index": 285
+              },
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 0.09734,
+                "zone_high": 0.0978,
+                "break_index": 289
+              },
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 0.09672,
+                "zone_high": 0.10004,
+                "break_index": 294
+              },
+              {
+                "type": "看跌订单块",
+                "direction": "short",
+                "zone_low": 0.09113,
+                "zone_high": 0.09194,
+                "break_index": 266
+              }
+            ],
+            "liquidity_sweep": null
+          }
+        },
+        "naked_k": {
+          "score": 0.71,
+          "patterns": [
+            {
+              "pattern": "长下影线(锤子/看涨拒绝)",
+              "direction": "long",
+              "strength": 0.71
+            },
+            {
+              "pattern": "内包线(蓄势待变盘)",
+              "direction": "neutral",
+              "strength": 0.5
+            }
+          ]
+        },
+        "funding": {
+          "score": -0.1,
+          "current_funding_pct": 0.0445,
+          "crowding": "正常范围",
+          "trend_note": "费率持续走高,多头拥挤度上升"
+        },
+        "open_interest": {
+          "score": 0.0,
+          "note": "OI历史快照不足(需连续跑批才能计算背离),本轮仅记录当前OI用于下次对比",
+          "oi_now": 296858659.0
+        },
+        "spot_perp": {
+          "score": 0.0,
+          "note": "现货或永续数据缺失"
+        },
+        "order_book_imbalance": {
+          "score": -0.46,
+          "raw_obi": -0.2299,
+          "exchanges_used": 2
+        },
+        "news_sentiment": {
+          "score": -0.3,
+          "matched_titles": []
+        }
+      },
+      "anomaly_market_pct": null,
+      "anomaly_note": "样本不足,暂无排名参考"
+    },
+    {
+      "symbol": "ARBUSDT",
+      "verdict": {
+        "total_score": 16.83,
+        "direction": "偏多",
+        "confidence": "低",
+        "contributions": {
+          "multi_tf_resonance": {
+            "score": -0.078,
+            "weight": 14,
+            "contribution": -1.09
+          },
+          "ict_smc_structure": {
+            "score": -0.2,
+            "weight": 27,
+            "contribution": -5.4
+          },
+          "price_action_naked_k": {
+            "score": 0.83,
+            "weight": 13,
+            "contribution": 10.79
+          },
+          "funding_rate": {
+            "score": 0.1,
+            "weight": 8,
+            "contribution": 0.8
+          },
+          "open_interest": {
+            "score": 0.5,
+            "weight": 22,
+            "contribution": 11.0
+          },
+          "spot_perp_basis": {
+            "score": 0.3,
+            "weight": 8,
+            "contribution": 2.4
+          },
+          "order_book_imbalance": {
+            "score": -0.178,
+            "weight": 6,
+            "contribution": -1.07
+          },
+          "news_sentiment": {
+            "score": -0.3,
+            "weight": 2,
+            "contribution": -0.6
+          }
+        },
+        "missing_modules": [
+          "macro_calendar",
+          "macro_market",
+          "etf_flow",
+          "trump_crypto_sentiment",
+          "options_skew"
+        ],
+        "weight_coverage_pct": 100.0
+      },
+      "plans": [],
+      "watchlist": [
+        {
+          "symbol": "ARBUSDT",
+          "line": "SMC精确入场(5m结构 → HTF流动性目标)",
+          "timeframe_basis": "5m",
+          "zone_type": "失衡缺口(FVG)",
+          "direction": "做多",
+          "entry_zone": [
+            0.10644,
+            0.10651
+          ],
+          "confirmation": "价格进入 0.10644 ~ 0.10651(失衡缺口(FVG))后,出现收盘价高于区间上沿的看涨确认K线,或该区间放量至近20根均量1.3倍以上",
+          "stop_loss": 0.106165,
+          "stop_loss_pct": 0.291,
+          "stop_within_target_range": true,
+          "tp1": 0.10737,
+          "tp1_is_fallback": false,
+          "tp1_risk_reward": 2.89,
+          "tp2": 0.109576,
+          "tp2_is_fallback": true,
+          "tp2_risk_reward": 10.0,
+          "meets_rr_threshold": false,
+          "extreme_rr_achieved": true,
+          "entry_zone_is_fallback": false,
+          "volatility_sl_note": "止损缓冲已按波动率修正(ATR倍数=1.2)"
+        }
+      ],
+      "phase": {
+        "phase": "阶段特征不明显",
+        "confidence": "低",
+        "reasoning": [
+          "未匹配到六个典型阶段组合中的任何一个,可能处于过渡状态"
+        ]
+      },
+      "volume_profile": {
+        "poc": 0.099269,
+        "vah": 0.108835,
+        "val": 0.09717,
+        "bin_size": 0.000467
+      },
+      "volume_profile_note": "价格处于价值区(VAH~VAL)内,属于公允价值区间,双向都有交易者认可",
+      "liquidation_simulation": {
+        "note": "本模拟基于成交量聚集区+常见杠杆倍数推算,非交易所真实清算数据,仅供剧本参考",
+        "long_liquidation_clusters_top3": [
+          {
+            "price_level": 0.095754,
+            "density": 2,
+            "leverages_involved": [
+              25,
+              50
+            ]
+          },
+          {
+            "price_level": 0.098634,
+            "density": 2,
+            "leverages_involved": [
+              10,
+              100
+            ]
+          },
+          {
+            "price_level": 0.087939,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          }
+        ],
+        "short_liquidation_clusters_top3": [
+          {
+            "price_level": 0.100664,
+            "density": 2,
+            "leverages_involved": [
+              25,
+              50
+            ]
+          },
+          {
+            "price_level": 0.097656,
+            "density": 1,
+            "leverages_involved": [
+              100
+            ]
+          },
+          {
+            "price_level": 0.098628,
+            "density": 1,
+            "leverages_involved": [
+              50
+            ]
+          }
+        ]
+      },
+      "htf_liquidity": {
+        "available": true,
+        "key_levels": {
+          "PDH": 0.1136,
+          "PDL": 0.10432,
+          "PWH": 0.1177,
+          "PWL": 0.09437
+        },
+        "confluence": {
+          "hits": [],
+          "confidence_boost": 0.0
+        }
+      },
+      "options_sentiment": null,
+      "anomaly_self_history_pct": 1.0,
+      "raw_signals": {
+        "resonance": {
+          "score": -0.078,
+          "trends": {
+            "5m": {
+              "direction": 0.285,
+              "label": "多头趋势"
+            },
+            "15m": {
+              "direction": 0.195,
+              "label": "震荡/趋势不明"
+            },
+            "1h": {
+              "direction": -0.302,
+              "label": "空头趋势"
+            },
+            "4h": {
+              "direction": -0.15,
+              "label": "震荡/趋势不明"
+            },
+            "1d": {
+              "direction": -1.0,
+              "label": "空头趋势"
+            }
+          },
+          "aligned": false
+        },
+        "ict_smc": {
+          "score": -0.2,
+          "detail": {
+            "bos_choch": {
+              "signal": null,
+              "trend_guess": "range"
+            },
+            "fair_value_gaps": [
+              {
+                "type": "看跌FVG",
+                "direction": "short",
+                "zone_low": 0.10829,
+                "zone_high": 0.10972,
+                "index": 292,
+                "filled": false
+              },
+              {
+                "type": "看跌FVG",
+                "direction": "short",
+                "zone_low": 0.10708,
+                "zone_high": 0.10765,
+                "index": 293,
+                "filled": false
+              }
+            ],
+            "order_blocks": [
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 0.10772,
+                "zone_high": 0.10833,
+                "break_index": 285
+              },
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 0.10772,
+                "zone_high": 0.10833,
+                "break_index": 286
+              },
+              {
+                "type": "看跌订单块",
+                "direction": "short",
+                "zone_low": 0.11057,
+                "zone_high": 0.11119,
+                "break_index": 272
+              },
+              {
+                "type": "看跌订单块",
+                "direction": "short",
+                "zone_low": 0.11006,
+                "zone_high": 0.11219,
+                "break_index": 292
+              }
+            ],
+            "liquidity_sweep": null
+          }
+        },
+        "naked_k": {
+          "score": 0.83,
+          "patterns": [
+            {
+              "pattern": "长下影线(锤子/看涨拒绝)",
+              "direction": "long",
+              "strength": 0.83
+            },
+            {
+              "pattern": "内包线(蓄势待变盘)",
+              "direction": "neutral",
+              "strength": 0.5
+            }
+          ]
+        },
+        "funding": {
+          "score": 0.1,
+          "current_funding_pct": -0.0373,
+          "crowding": "正常范围",
+          "trend_note": "费率持续走低,空头拥挤度上升"
+        },
+        "open_interest": {
+          "score": 0.5,
+          "note": "价涨OI增:新多头进场,趋势健康",
+          "oi_change": 4694015.5,
+          "oi_change_pct": 2.2192570396383244
+        },
+        "spot_perp": {
+          "score": 0.3,
+          "basis_pct": 0.0281,
+          "notes": [
+            "永续CVD下降但现货CVD走平/上升:下跌主要是杠杆挤压,非真实抛售"
+          ]
+        },
+        "order_book_imbalance": {
+          "score": -0.178,
+          "raw_obi": -0.0889,
+          "exchanges_used": 2
+        },
+        "news_sentiment": {
+          "score": -0.3,
+          "matched_titles": []
+        }
+      },
+      "anomaly_market_pct": 0.579,
+      "anomaly_note": "自身历史排名前0%、全场强度排名前42%、OI变化量(张)约4,694,015.50"
+    },
+    {
+      "symbol": "INJUSDT",
+      "verdict": {
+        "total_score": 14.75,
+        "direction": "中性/观望",
+        "confidence": "低",
+        "contributions": {
+          "multi_tf_resonance": {
+            "score": -0.004,
+            "weight": 14,
+            "contribution": -0.06
+          },
+          "ict_smc_structure": {
+            "score": 0.2,
+            "weight": 27,
+            "contribution": 5.4
+          },
+          "price_action_naked_k": {
+            "score": 0.0,
+            "weight": 13,
+            "contribution": 0.0
+          },
+          "funding_rate": {
+            "score": 0.0,
+            "weight": 8,
+            "contribution": 0.0
+          },
+          "open_interest": {
+            "score": 0.5,
+            "weight": 22,
+            "contribution": 11.0
+          },
+          "spot_perp_basis": {
+            "score": 0.0,
+            "weight": 8,
+            "contribution": 0.0
+          },
+          "order_book_imbalance": {
+            "score": -0.166,
+            "weight": 6,
+            "contribution": -1.0
+          },
+          "news_sentiment": {
+            "score": -0.3,
+            "weight": 2,
+            "contribution": -0.6
+          }
+        },
+        "missing_modules": [
+          "macro_calendar",
+          "macro_market",
+          "etf_flow",
+          "trump_crypto_sentiment",
+          "options_skew"
+        ],
+        "weight_coverage_pct": 100.0
+      },
+      "plans": [],
+      "watchlist": [
+        {
+          "symbol": "INJUSDT",
+          "line": "SMC精确入场(5m结构 → HTF流动性目标)",
+          "timeframe_basis": "5m",
+          "zone_type": "订单块(OB)",
+          "direction": "做多",
+          "entry_zone": [
+            5.177,
+            5.188
+          ],
+          "confirmation": "价格进入 5.177 ~ 5.188(订单块(OB))后,出现收盘价高于区间上沿的看涨确认K线,或该区间放量至近20根均量1.3倍以上",
+          "stop_loss": 5.1602,
+          "stop_loss_pct": 0.43,
+          "stop_within_target_range": true,
+          "tp1": 5.19,
+          "tp1_is_fallback": false,
+          "tp1_risk_reward": 0.34,
+          "tp2": 5.224,
+          "tp2_is_fallback": false,
+          "tp2_risk_reward": 1.86,
+          "meets_rr_threshold": false,
+          "extreme_rr_achieved": false,
+          "entry_zone_is_fallback": false,
+          "volatility_sl_note": "止损缓冲已按波动率修正(ATR倍数=1.2)"
+        }
+      ],
+      "phase": {
+        "phase": "阶段特征不明显",
+        "confidence": "低",
+        "reasoning": [
+          "未匹配到六个典型阶段组合中的任何一个,可能处于过渡状态"
+        ]
+      },
+      "volume_profile": {
+        "poc": 4.86857,
+        "vah": 5.08382,
+        "val": 4.7222,
+        "bin_size": 0.01722
+      },
+      "volume_profile_note": "价格高于价值区(VAH以上),追高风险较大",
+      "liquidation_simulation": {
+        "note": "本模拟基于成交量聚集区+常见杠杆倍数推算,非交易所真实清算数据,仅供剧本参考",
+        "long_liquidation_clusters_top3": [
+          {
+            "price_level": 4.698379,
+            "density": 2,
+            "leverages_involved": [
+              25,
+              100
+            ]
+          },
+          {
+            "price_level": 4.273591,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          },
+          {
+            "price_level": 4.406056,
+            "density": 1,
+            "leverages_involved": [
+              10
+            ]
+          }
+        ],
+        "short_liquidation_clusters_top3": [
+          {
+            "price_level": 4.890195,
+            "density": 2,
+            "leverages_involved": [
+              25,
+              100
+            ]
+          },
+          {
+            "price_level": 5.165443,
+            "density": 2,
+            "leverages_involved": [
+              10,
+              50
+            ]
+          },
+          {
+            "price_level": 4.745811,
+            "density": 1,
+            "leverages_involved": [
+              100
+            ]
+          }
+        ]
+      },
+      "htf_liquidity": {
+        "available": true,
+        "key_levels": {
+          "PDH": 5.411,
+          "PDL": 4.947,
+          "PWH": 5.224,
+          "PWL": 4.55
+        },
+        "confluence": {
+          "hits": [],
+          "confidence_boost": 0.0
+        }
+      },
+      "options_sentiment": null,
+      "anomaly_self_history_pct": 1.0,
+      "raw_signals": {
+        "resonance": {
+          "score": -0.004,
+          "trends": {
+            "5m": {
+              "direction": 0.28,
+              "label": "多头趋势"
+            },
+            "15m": {
+              "direction": -0.314,
+              "label": "空头趋势"
+            },
+            "1h": {
+              "direction": -0.151,
+              "label": "震荡/趋势不明"
+            },
+            "4h": {
+              "direction": 0.533,
+              "label": "多头趋势"
+            },
+            "1d": {
+              "direction": -0.4,
+              "label": "空头趋势"
+            }
+          },
+          "aligned": false
+        },
+        "ict_smc": {
+          "score": 0.2,
+          "detail": {
+            "bos_choch": {
+              "signal": null,
+              "trend_guess": "up"
+            },
+            "fair_value_gaps": [
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 5.002,
+                "zone_high": 5.016,
+                "index": 260,
+                "filled": false
+              },
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 5.05,
+                "zone_high": 5.066,
+                "index": 261,
+                "filled": false
+              },
+              {
+                "type": "看涨FVG",
+                "direction": "long",
+                "zone_low": 5.082,
+                "zone_high": 5.148,
+                "index": 262,
+                "filled": false
+              }
+            ],
+            "order_blocks": [
+              {
+                "type": "看涨订单块",
+                "direction": "long",
+                "zone_low": 4.957,
+                "zone_high": 5.001,
+                "break_index": 259
+              }
+            ],
+            "liquidity_sweep": null
+          }
+        },
+        "naked_k": {
+          "score": 0.0,
+          "patterns": [
+            {
+              "pattern": "内包线(蓄势待变盘)",
+              "direction": "neutral",
+              "strength": 0.5
+            }
+          ]
+        },
+        "funding": {
+          "score": 0.0,
+          "current_funding_pct": -0.0058,
+          "crowding": "正常范围",
+          "trend_note": ""
+        },
+        "open_interest": {
+          "score": 0.5,
+          "note": "价涨OI增:新多头进场,趋势健康",
+          "oi_change": 35241.0,
+          "oi_change_pct": 1.083233330229833
+        },
+        "spot_perp": {
+          "score": 0.0,
+          "basis_pct": 0.0193,
+          "notes": []
+        },
+        "order_book_imbalance": {
+          "score": -0.166,
+          "raw_obi": -0.0829,
+          "exchanges_used": 2
+        },
+        "news_sentiment": {
+          "score": -0.3,
+          "matched_titles": []
+        }
+      },
+      "anomaly_market_pct": 0.474,
+      "anomaly_note": "自身历史排名前0%、全场强度排名靠后、OI变化量(张)约35,241.00"
+    }
+  ]
 }

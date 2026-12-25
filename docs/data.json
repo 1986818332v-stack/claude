@@ -1,5 +1,86 @@
 {
-  "scan_time": "2026-12-25T16:16:21.485724+00:00",
+  "scan_time": "2026-12-25T21:26:29.350820+00:00",
   "portfolio_warning": null,
-  "items": []
+  "items": [
+    {
+      "symbol": "WLDUSDT",
+      "direction": "偏多",
+      "score": 30.99,
+      "confidence": "低",
+      "phase": "吸筹期",
+      "num_plans": 0
+    },
+    {
+      "symbol": "APTUSDT",
+      "direction": "偏多",
+      "score": 27.98,
+      "confidence": "低",
+      "phase": "阶段特征不明显",
+      "num_plans": 0
+    },
+    {
+      "symbol": "SOLUSDT",
+      "direction": "偏多",
+      "score": 25.07,
+      "confidence": "低",
+      "phase": "吸筹期",
+      "num_plans": 0
+    },
+    {
+      "symbol": "BTCUSDT",
+      "direction": "偏多",
+      "score": 20.31,
+      "confidence": "低",
+      "phase": "阶段特征不明显",
+      "num_plans": 0
+    },
+    {
+      "symbol": "STRKUSDT",
+      "direction": "偏多",
+      "score": 19.93,
+      "confidence": "低",
+      "phase": "阶段特征不明显",
+      "num_plans": 0
+    },
+    {
+      "symbol": "SUPERUSDT",
+      "direction": "偏多",
+      "score": 18.85,
+      "confidence": "低",
+      "phase": "阶段特征不明显",
+      "num_plans": 1
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "direction": "偏多",
+      "score": 18.4,
+      "confidence": "低",
+      "phase": "派发期",
+      "num_plans": 0
+    },
+    {
+      "symbol": "CAPUSDT",
+      "direction": "偏多",
+      "score": 16.84,
+      "confidence": "低",
+      "phase": "阶段特征不明显",
+      "num_plans": 0
+    },
+    {
+      "symbol": "ARBUSDT",
+      "direction": "偏多",
+      "score": 16.83,
+      "confidence": "低",
+      "phase": "阶段特征不明显",
+      "num_plans": 0
+    },
+    {
+      "symbol": "INJUSDT",
+      "direction": "中性/观望",
+      "score": 14.75,
+      "confidence": "低",
+      "phase": "阶段特征不明显",
+      "num_plans": 0
+    }
+  ]
 }
