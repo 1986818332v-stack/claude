@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-29T02:46:24.643018+00:00",
+  "scan_time": "2026-12-29T10:29:30.501221+00:00",
   "macro_context": {
     "macro_risk": {
       "nearest_event": "非农就业数据(NFP)",
@@ -26,7 +26,7 @@
     },
     "btc_etf": {
       "available": true,
-      "cumulative_total_flow_musd": 49215.0,
+      "cumulative_total_flow_musd": 49293.0,
       "latest_day_flow_musd": -1113.7,
       "latest_day_label": "Minimum",
       "source": "https://farside.co.uk/btc/"
