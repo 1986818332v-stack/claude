@@ -1,19 +1,19 @@
 {
-  "scan_time": "2026-12-31T22:29:07.288499+00:00",
+  "scan_time": "2027-01-01T03:06:46.618253+00:00",
   "macro_context": {
     "macro_risk": {
       "nearest_event": "非农就业数据(NFP)",
       "event_datetime_utc_approx": "2027-01-01T08:30:00",
-      "hours_until": 32.5,
+      "hours_until": 8.5,
       "fomc": {
         "start": "2027-01-26",
         "end": "2027-01-27",
         "has_sep_dot_plot": false,
-        "days_until_decision": 27
+        "days_until_decision": 26
       },
       "next_nfp": "2027-01-01",
       "cpi": {
-        "window": "2026-12-10 ~ 2026-12-15",
+        "window": "2027-01-10 ~ 2027-01-15",
         "precise": false,
         "note": "CPI精确日期未在config.CPI_RELEASE_DATES_KNOWN中维护,建议核对BLS官网后补充"
       }
@@ -33,7 +33,7 @@
     },
     "eth_etf": {
       "available": true,
-      "cumulative_total_flow_musd": 10630.0,
+      "cumulative_total_flow_musd": 10615.0,
       "latest_day_flow_musd": -465.1,
       "latest_day_label": "Minimum",
       "source": "https://farside.co.uk/eth/"
@@ -46,8 +46,8 @@
     "sector_clusters": {}
   },
   "geopolitical_risk": {
-    "score": -0.3,
-    "risk_level": "中"
+    "score": 0.0,
+    "risk_level": "平稳"
   },
   "results": []
 }
